@@ -108,138 +108,234 @@
 </table>
 <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 950px; margin: 0 auto; color: #24292e;">
 
-  <!-- TABLE 1: MORPHOLOGICAL CHART -->
-  <h3 style="margin-bottom: 10px; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em;">Activity 3: Morphological Chart</h3>
-  <div style="overflow-x: auto; margin-bottom: 30px;">
-    <table style="width: 100%; border-collapse: collapse; background-color: #ffffff; border: 1px solid #d3d3d3; font-size: 13px; text-align: left;">
+  <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 1000px; margin: 0 auto; color: #1f2328;">
+
+  <!-- TOP HEADER -->
+  <div style="background-color: #1a365d; color: #ffffff; text-align: center; font-weight: bold; font-size: 18px; padding: 12px; border-radius: 6px 6px 0 0; letter-spacing: 0.5px;">
+    MORPHOLOGICAL CHART – PERPETUAL CALENDAR (MEANS)
+  </div>
+
+  <!-- TABLE 1: MORPHOLOGICAL CHART WITH IMAGES -->
+  <div style="overflow-x: auto; margin-bottom: 35px;">
+    <table style="width: 100%; border-collapse: collapse; background-color: #ffffff; border: 1px solid #d0d7de; font-size: 13px; text-align: center;">
       <thead>
-        <tr style="background-color: #2a5272; color: #ffffff;">
-          <th style="padding: 10px; border: 1px solid #d3d3d3; text-align: center; width: 8%;">S. No.</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 22%;">Subfunctions</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 17.5%;">Means 1 (Reference)</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 17.5%;">Means 2</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 17.5%;">Means 3</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 17.5%;">Means 4</th>
+        <tr style="background-color: #ddf4ff; color: #0969da; font-weight: bold;">
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 8%;">Serial No.</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 18%; text-align: left;">Subfunctions</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 18.5%;">Means 1 (Reference Design)</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 18.5%;">Means 2</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 18.5%;">Means 3</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 18.5%;">Means 4</th>
         </tr>
       </thead>
       <tbody>
-        <tr style="background-color: #f8f9fa;">
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">1</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Display Mechanism</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Flip Cards / Drum</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Rotating Discs</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">OLED / TFT Screen</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">7-Segment LED Display</td>
-        </tr>
+        
+        <!-- Row 1: Display Mechanism -->
         <tr>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">2</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Drive Mechanism</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">DC Geared Motor + Pulley</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Stepper Motor + Gears</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Servo Motor Direct Drive</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Solenoid Actuator Ratchet</td>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; font-size: 20px; background-color: #e6f0fa;">1</td>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; text-align: left; background-color: #e6f0fa; font-size: 14px;">Display Mechanism</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_FLIP_CARDS" alt="Flip Cards / Drum" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">Flip Cards / Drum</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_ROTATING_DISCS" alt="Rotating Discs" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">Rotating Discs</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_OLED" alt="OLED / TFT Screen" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">OLED / TFT Screen</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_7SEGMENT" alt="7-Segment LED Display" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">7-Segment LED Display</div>
+          </td>
         </tr>
-        <tr style="background-color: #f8f9fa;">
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">3</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Microcontroller</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">ESP32 Dev Board</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Arduino Uno / Nano</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Raspberry Pi Pico</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">STM32 Microcontroller</td>
-        </tr>
+
+        <!-- Row 2: Drive Mechanism -->
         <tr>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">4</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Motor Driver Circuit</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">L298N Motor Driver</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">A4988 Stepper Driver</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">TB6612FNG Dual Driver</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">MOSFET Switching Array</td>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; font-size: 20px; background-color: #e6f4ea;">2</td>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; text-align: left; background-color: #e6f4ea; font-size: 14px;">Drive Mechanism</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_DC_MOTOR" alt="DC Geared Motor" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">DC Geared Motor</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_STEPPER_MOTOR" alt="Stepper Motor + Spur Gears" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">Stepper Motor + Spur Gears</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_SERVO_MOTOR" alt="Servo Motor Direct Drive" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">Servo Motor Direct Drive</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_SOLENOID" alt="Solenoid Actuator Ratchet" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">Solenoid Actuator Ratchet</div>
+          </td>
         </tr>
-        <tr style="background-color: #f8f9fa;">
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">5</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Power Supply</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">7.4V Li-ion Battery</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">5V USB Type-C Adapter</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">12V DC Power Adapter</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Solar + AA Batteries</td>
-        </tr>
+
+        <!-- Row 3: Microcontroller / Control Unit -->
         <tr>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">6</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Frame & Housing</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">3D Printed Frame & Bezel</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Laser-cut Acrylic Frame</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">CNC Aluminum Case</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Molded ABS Plastic</td>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; font-size: 20px; background-color: #fff4e5;">3</td>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; text-align: left; background-color: #fff4e5; font-size: 14px;">Microcontroller / Control Unit</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_ESP32" alt="ESP32 Dev Board" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">ESP32 Dev Board</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_ESP32" alt="ESP32 Dev Board" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">ESP32 Dev Board</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_ESP32" alt="ESP32 Dev Board" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">ESP32 Dev Board</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_ESP32" alt="ESP32 Dev Board" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">ESP32 Dev Board</div>
+          </td>
         </tr>
+
+        <!-- Row 4: Motor Driver Circuit -->
+        <tr>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; font-size: 20px; background-color: #f2eefb;">4</td>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; text-align: left; background-color: #f2eefb; font-size: 14px;">Motor Driver Circuit</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_L298N" alt="L298N Motor Driver" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">L298N Motor Driver</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_A4988" alt="A4988 Stepper Driver" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">A4988 Stepper Driver</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_TB6612" alt="TB6612FNG Dual Driver" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">TB6612FNG Dual Driver</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_MOSFET" alt="MOSFET Switching Array" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">MOSFET Switching Array</div>
+          </td>
+        </tr>
+
+        <!-- Row 5: Power Supply -->
+        <tr>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; font-size: 20px; background-color: #e6f7ff;">5</td>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; text-align: left; background-color: #e6f7ff; font-size: 14px;">Power Supply</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_BATTERY" alt="7.4V Li-ion Battery Pack" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">7.4V Li-ion Battery Pack</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_USB" alt="5V USB Type-C Adapter" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">5V USB Type-C Adapter</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_12V_ADAPTER" alt="12V DC Power Adapter" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">12V DC Power Adapter</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_SOLAR" alt="Solar Panel with AA Rechargeable Batteries" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">Solar Panel with AA Rechargeable Batteries</div>
+          </td>
+        </tr>
+
+        <!-- Row 6: Frame & Housing Structure -->
+        <tr>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; font-size: 20px; background-color: #ffeef0;">6</td>
+          <td style="padding: 12px; border: 1px solid #d0d7de; font-weight: bold; text-align: left; background-color: #ffeef0; font-size: 14px;">Frame & Housing Structure</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_3D_PRINT" alt="3D Printed Frame & Bezel" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">3D Printed Frame & Bezel</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_ACRYLIC" alt="Laser-cut Acrylic Frame" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">Laser-cut Acrylic Frame</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_ALUMINUM" alt="CNC Machined Aluminum Case" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">CNC Machined Aluminum Case</div>
+          </td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">
+            <img src="YOUR_IMAGE_URL_ABS" alt="Molded ABS Plastic Enclosure" style="max-width: 110px; max-height: 75px; display: block; margin: 0 auto 6px auto; border-radius: 4px;" />
+            <div style="font-size: 12px; font-weight: 600;">Molded ABS Plastic Enclosure</div>
+          </td>
+        </tr>
+
       </tbody>
     </table>
   </div>
 
-  <!-- TABLE 2: CONCEPT DESIGN -->
-  <h3 style="margin-bottom: 10px; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em;">Concept Design</h3>
+  <!-- CONCEPT DESIGN HEADER -->
+  <div style="background-color: #1e4620; color: #ffffff; text-align: center; font-weight: bold; font-size: 18px; padding: 12px; border-radius: 6px 6px 0 0; letter-spacing: 0.5px;">
+    CONCEPT DESIGN
+  </div>
+
+  <!-- TABLE 2: CONCEPT DESIGN TABLE -->
   <div style="overflow-x: auto;">
-    <table style="width: 100%; border-collapse: collapse; background-color: #ffffff; border: 1px solid #d3d3d3; font-size: 13px; text-align: left;">
+    <table style="width: 100%; border-collapse: collapse; background-color: #ffffff; border: 1px solid #d0d7de; font-size: 13px; text-align: left;">
       <thead>
-        <tr style="background-color: #2e6f40; color: #ffffff;">
-          <th style="padding: 10px; border: 1px solid #d3d3d3; text-align: center; width: 8%;">S. No.</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 22%;">Subfunctions</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 17.5%;">Concept 1 (Current)</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 17.5%;">Concept 2 (Precision)</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 17.5%;">Concept 3 (Digital)</th>
-          <th style="padding: 10px; border: 1px solid #d3d3d3; width: 17.5%;">Concept 4 (Low-Power)</th>
+        <tr style="background-color: #dafbe1; color: #1a7f37; font-weight: bold;">
+          <th style="padding: 10px; border: 1px solid #d0d7de; text-align: center; width: 8%;">Serial No.</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 22%;">Subfunctions</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 17.5%;">Concept 1</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 17.5%;">Concept 2</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 17.5%;">Concept 3</th>
+          <th style="padding: 10px; border: 1px solid #d0d7de; width: 17.5%;">Concept 4</th>
         </tr>
       </thead>
       <tbody>
-        <tr style="background-color: #f2f9f4;">
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">1</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Display Mechanism</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Flip Cards / Drum</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Rotating Discs</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">OLED / TFT Screen</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">7-Segment LED Display</td>
+        <tr style="background-color: #f6f8fa;">
+          <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center; font-weight: bold;">1</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de; font-weight: bold;">Display Mechanism</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">Flip Cards / Drum</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">Rotating Discs</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">OLED / TFT Screen</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">7-Segment LED Display</td>
         </tr>
         <tr>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">2</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Drive Mechanism</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">DC Geared Motor + Pulley</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Stepper Motor + Gears</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; color: #888888;">N/A (Electronic)</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Solenoid Actuator Ratchet</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center; font-weight: bold;">2</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de; font-weight: bold;">Drive Mechanism</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">DC Geared Motor</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">Stepper Motor + Spur Gears</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">Servo Motor Direct Drive</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">Solenoid Actuator Ratchet</td>
         </tr>
-        <tr style="background-color: #f2f9f4;">
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">3</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Microcontroller</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">ESP32 Dev Board</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Raspberry Pi Pico</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">ESP32 Dev Board</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Arduino Nano</td>
-        </tr>
-        <tr>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">4</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Motor Driver Circuit</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">L298N Motor Driver</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">A4988 Stepper Driver</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; color: #888888;">N/A (Integrated)</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">MOSFET Switching Array</td>
-        </tr>
-        <tr style="background-color: #f2f9f4;">
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">5</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Power Supply</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">7.4V Li-ion Battery</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">12V DC Adapter</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">5V USB Type-C</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Solar + AA Batteries</td>
+        <tr style="background-color: #f6f8fa;">
+          <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center; font-weight: bold;">3</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de; font-weight: bold;">Microcontroller / Control Unit</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">ESP32 Dev Board</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">ESP32 Dev Board</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">ESP32 Dev Board</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">ESP32 Dev Board</td>
         </tr>
         <tr>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; text-align: center; font-weight: bold;">6</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3; font-weight: bold;">Frame & Housing</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">3D Printed Frame</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Laser-cut Acrylic</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">CNC Aluminum Case</td>
-          <td style="padding: 8px; border: 1px solid #d3d3d3;">Molded ABS Plastic</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center; font-weight: bold;">4</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de; font-weight: bold;">Motor Driver Circuit</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">L298N Motor Driver</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">A4988 Stepper Driver</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">TB6612FNG Dual Driver</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">MOSFET Switching Array</td>
+        </tr>
+        <tr style="background-color: #f6f8fa;">
+          <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center; font-weight: bold;">5</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de; font-weight: bold;">Power Supply</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">7.4V Li-ion Battery Pack</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">5V USB Type-C Adapter</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">12V DC Power Adapter</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">Solar Panel with AA Rechargeable Batteries</td>
+        </tr>
+        <tr>
+          <td style="padding: 10px; border: 1px solid #d0d7de; text-align: center; font-weight: bold;">6</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de; font-weight: bold;">Frame & Housing Structure</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">3D Printed Frame & Bezel</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">Laser-cut Acrylic Frame</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">CNC Machined Aluminum Case</td>
+          <td style="padding: 10px; border: 1px solid #d0d7de;">Molded ABS Plastic Enclosure</td>
         </tr>
       </tbody>
     </table>
   </div>
 
 </div>
+<img width="1280" height="853" alt="WhatsApp Image 2026-10-05 at 8 50 42 PM" src="https://github.com/user-attachments/assets/567be632-ce5b-4119-8386-d8e4eeb42915" />
