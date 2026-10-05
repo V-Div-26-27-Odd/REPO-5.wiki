@@ -12,38 +12,38 @@
   <tbody>
     <tr>
       <td align="center">1</td>
-      <td>Anjum Tamboli</td>
-      <td>anjumtamboli</td>
-      <td align="center">2240</td>
+      <td>Adithya G</td>
+      <td>adithya152008</td>
+      <td align="center">2202</td>
     </tr>
     <tr>
       <td align="center">2</td>
-      <td>Jyothi Swaroop HJ</td>
-      <td>jyothiswaroop0827</td>
-      <td align="center">2244</td>
+      <td>P Daniel</td>
+      <td>Daniel2008974</td>
+      <td align="center">2255</td>
     </tr>
     <tr>
       <td align="center">3</td>
-      <td>Pooja Jadar</td>
-      <td>PoojaJadar09</td>
-      <td align="center">2230</td>
+      <td>Sathvik P Shetty</td>
+      <td>Satvik@2569</td>
+      <td align="center">2229</td>
     </tr>
     <tr>
       <td align="center">4</td>
-      <td>Shreyas</td>
-      <td>shrey-yess</td>
-      <td align="center">2234</td>
+      <td>Prapti M Mane</td>
+      <td>praptimane12</td>
+      <td align="center">2203</td>
     </tr>
     <tr>
       <td align="center">5</td>
-      <td>Smrithi</td>
-      <td>Smrithi123-hub</td>
-      <td align="center">2213</td>
+      <td>Srivatsa</td>
+      <td>Srivatsa20081</td>
+      <td align="center">2215</td>
     </tr>
   </tbody>
 </table>
 
-<h2>00 ED Worksheet - Team 08</h2>
+<h2>00 ED Worksheet - Team 05</h2>
 
 <table>
   <thead>
