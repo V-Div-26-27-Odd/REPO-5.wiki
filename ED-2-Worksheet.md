@@ -260,66 +260,54 @@
     <div style="display: inline-block; background-color: #1f3a60; color: #ffffff; font-weight: bold; font-size: 14px; padding: 12px 24px; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); border: 1px solid #10233d;">
       MAIN FUNCTION: Display and Maintain the Correct Date
     </div>
-  </div>
+  <h2 align="center">Activity 2 - Function Tree</h2>
 
-  <!-- THREE COLUMNS CONTAINER -->
-  <div style="display: flex; gap: 15px; justify-content: space-between; align-items: flex-start;">
+<div align="center">
+<table width="100%" style="border:none;">
+<tr>
+<td colspan="3" align="center" style="background-color:#1f3a60; color:#ffffff; font-weight:bold; padding:12px; border-radius:6px;">
+MAIN FUNCTION: Display and Maintain the Correct Date
+</td>
+</tr>
+</table>
+</div>
 
-    <!-- COLUMN 1: INPUT -->
-    <div style="flex: 1; min-width: 0;">
-      <!-- Category Header -->
-      <div style="background-color: #63a4d8; color: #ffffff; font-weight: bold; font-size: 13px; text-align: center; padding: 10px; border-radius: 6px; margin-bottom: 12px; min-height: 38px; display: flex; align-items: center; justify-content: center;">
-        1. INPUT (Receive Data and User Commands)
-      </div>
-      <!-- Items -->
-      <div style="display: flex; flex-direction: column; gap: 8px;">
-        <div style="background-color: #d1e7dd; color: #0f5132; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #198754; font-weight: 500;">
-          1. Receive time data (RTC / Wi-Fi)
-        </div>
-        <div style="background-color: #d1e7dd; color: #0f5132; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #198754; font-weight: 500;">
-          2. Receive user commands (buttons)
-        </div>
-        <div style="background-color: #d1e7dd; color: #0f5132; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #198754; font-weight: 500;">
-          3. Set date manually (user input)
-        </div>
-        <div style="background-color: #d1e7dd; color: #0f5132; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #198754; font-weight: 500;">
-          4. Receive power (5V USB)
-        </div>
-      </div>
-    </div>
+<br>
 
-    <!-- COLUMN 2: PROCESS -->
-    <div style="flex: 1; min-width: 0;">
-      <!-- Category Header -->
-      <div style="background-color: #5bb381; color: #ffffff; font-weight: bold; font-size: 13px; text-align: center; padding: 10px; border-radius: 6px; margin-bottom: 12px; min-height: 38px; display: flex; align-items: center; justify-content: center;">
-        2. PROCESS (Calculate and Manage Date)
-      </div>
-      <!-- Items -->
-      <div style="display: flex; flex-direction: column; gap: 8px;">
-        <div style="background-color: #d1e7dd; color: #0f5132; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #198754; font-weight: 500;">
-          5. Calculate date (ESP32)
-        </div>
-        <div style="background-color: #d1e7dd; color: #0f5132; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #198754; font-weight: 500;">
-          6. Calculate month (ESP32)
-        </div>
-        <div style="background-color: #d1e7dd; color: #0f5132; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #198754; font-weight: 500;">
-          7. Calculate year (ESP32)
-        </div>
-        <div style="background-color: #d1e7dd; color: #0f5132; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #198754; font-weight: 500;">
-          8. Detect leap year (algorithm)
-        </div>
-        <div style="background-color: #d1e7dd; color: #0f5132; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #198754; font-weight: 500;">
-          9. Update calendar (software logic)
-        </div>
-      </div>
-    </div>
-
-    <!-- COLUMN 3: MECHANICAL OUTPUT -->
-    <div style="flex: 1; min-width: 0;">
-      <!-- Category Header -->
-      <div style="background-color: #e5a337; color: #ffffff; font-weight: bold; font-size: 13px; text-align: center; padding: 10px; border-radius: 6px; margin-bottom: 12px; min-height: 38px; display: flex; align-items: center; justify-content: center;">
-        3. MECHANICAL OUTPUT (Move and Display)
-      </div>
+<table>
+<thead>
+<tr>
+<th width="33%" align="center" style="background-color:#63a4d8; color:#ffffff;">1. INPUT (Receive Data and Commands)</th>
+<th width="33%" align="center" style="background-color:#5bb381; color:#ffffff;">2. PROCESS (Calculate and Manage Date)</th>
+<th width="33%" align="center" style="background-color:#e5a337; color:#ffffff;">3. MECHANICAL OUTPUT (Move & Display)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">
+1. Receive time data (RTC / Wi-Fi)<br><br>
+2. Receive user commands (buttons)<br><br>
+3. Set date manually (user input)<br><br>
+4. Receive power (5V USB)
+</td>
+<td valign="top">
+5. Calculate date (ESP32)<br><br>
+6. Calculate month (ESP32)<br><br>
+7. Calculate year (ESP32)<br><br>
+8. Detect leap year (algorithm)<br><br>
+9. Update calendar (software logic)
+</td>
+<td valign="top">
+10. Move servo (SG90)<br><br>
+11. Flip cards (mechanism)<br><br>
+12. Align cards (guides/rails)<br><br>
+13. Display date (flip panels)<br><br>
+14. Display month (flip panels)<br><br>
+15. Display year (flip panels)
+</td>
+</tr>
+</tbody>
+</table>
       <!-- Items -->
       <div style="display: flex; flex-direction: column; gap: 8px;">
         <div style="background-color: #fff3cd; color: #664d03; font-size: 12px; padding: 8px 10px; border-radius: 5px; border-left: 4px solid #ffc107; font-weight: 500;">
