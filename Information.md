@@ -1,4 +1,4 @@
-<h2>Project Contributors: Team 08</h2>
+<h2>Project Contributors: Team 05</h2>
 
 <table>
   <thead>
