@@ -244,3 +244,8 @@
   </div>
 
 </div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #2b5b84; color: #ffffff; text-align: center; font-weight: bold; font-size: 16px; padding: 12px 20px; border-radius: 6px; letter-spacing: 0.5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+  Activity 2 - Function Tree
+</div>
+<img width="1408" height="768" alt="Gemini_Generated_Image_kuqbgjkuqbgjkuqb" src="https://github.com/user-attachments/assets/caa0f572-8bdc-4993-8b62-a0e44725c13c" />
+
