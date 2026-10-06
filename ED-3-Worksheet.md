@@ -1,245 +1,51 @@
-<div align="center">
+### Task 1: Assign weights to the objectives
 
-<h3>Task 1: Assign weights to the objectives</h3>
-<table border="1">
-  <thead>
-    <tr>
-      <th align="left">Objectives</th>
-      <th align="center">Weights</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td align="left">Safety</td><td align="center">3</td></tr>
-    <tr><td align="left">Ease of use</td><td align="center">2</td></tr>
-    <tr><td align="left">Portability</td><td align="center">1</td></tr>
-    <tr><td align="left">Use of standard components</td><td align="center">2</td></tr>
-    <tr><td align="left">Cost</td><td align="center">2</td></tr>
-  </tbody>
-</table>
+| Objectives | Weights |
+| :--- | :---: |
+| Safety | 3 |
+| Ease of use | 2 |
+| Portability | 1 |
+| Use of standard components | 2 |
+| Cost | 2 |
 
-<br>
+---
 
-<h3>Task 2: Write Pugh chart for the 4 alternative designs shown in figures</h3>
-<table border="1">
-  <thead>
-    <tr>
-      <th align="left">Design Objectives</th>
-      <th align="center">Weights</th>
-      <th align="center">Design 1</th>
-      <th align="center">Design 2</th>
-      <th align="center">Design 3</th>
-      <th align="center">Design 4</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="left">Safety</td>
-      <td align="center">3</td>
-      <td align="center">DATUM</td>
-      <td align="center">0</td>
-      <td align="center">0</td>
-      <td align="center">-</td>
-    </tr>
-    <tr>
-      <td align="left">Ease of use</td>
-      <td align="center">2</td>
-      <td align="center">DATUM</td>
-      <td align="center">-</td>
-      <td align="center">+</td>
-      <td align="center">-</td>
-    </tr>
-    <tr>
-      <td align="left">Portability</td>
-      <td align="center">1</td>
-      <td align="center">DATUM</td>
-      <td align="center">0</td>
-      <td align="center">-</td>
-      <td align="center">0</td>
-    </tr>
-    <tr>
-      <td align="left">Use of standard components</td>
-      <td align="center">2</td>
-      <td align="center">DATUM</td>
-      <td align="center">0</td>
-      <td align="center">-</td>
-      <td align="center">-</td>
-    </tr>
-    <tr>
-      <td align="left">Cost</td>
-      <td align="center">2</td>
-      <td align="center">DATUM</td>
-      <td align="center">0</td>
-      <td align="center">-</td>
-      <td align="center">0</td>
-    </tr>
-    <tr>
-      <td align="left"><b>Score (+)</b></td>
-      <td align="center"></td>
-      <td align="center">-</td>
-      <td align="center">0</td>
-      <td align="center">1</td>
-      <td align="center">0</td>
-    </tr>
-    <tr>
-      <td align="left"><b>Score (-)</b></td>
-      <td align="center"></td>
-      <td align="center">-</td>
-      <td align="center">1</td>
-      <td align="center">3</td>
-      <td align="center">3</td>
-    </tr>
-    <tr>
-      <td align="left"><b>Total (+ / -)</b></td>
-      <td align="center"></td>
-      <td align="center">-</td>
-      <td align="center">-1</td>
-      <td align="center">-2</td>
-      <td align="center">-3</td>
-    </tr>
-  </tbody>
-</table>
+### Task 2: Write Pugh chart for the 4 alternative designs shown in figures
 
-<br>
+| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Safety | 3 | DATUM | 0 | 0 | - |
+| Ease of use | 2 | DATUM | - | + | - |
+| Portability | 1 | DATUM | 0 | - | 0 |
+| Use of standard components | 2 | DATUM | 0 | - | - |
+| Cost | 2 | DATUM | 0 | - | 0 |
+| **Score (+)** | | - | **0** | **1** | **0** |
+| **Score (-)** | | - | **1** | **3** | **3** |
+| **Total (+ / -)** | | - | **-1** | **-2** | **-3** |
 
-<h3>Task 3: Justification for the scores given</h3>
-<table border="1">
-  <thead>
-    <tr>
-      <th align="center">Design No.</th>
-      <th align="center">Objective</th>
-      <th align="center">Score Allocated</th>
-      <th align="left">Justification for the Score</th>
-    </tr>
-  </thead>
-  <tbody>
-    <!-- Design 1 -->
-    <tr>
-      <td align="center"><b>1</b></td>
-      <td align="center">Safety</td>
-      <td align="center">Datum</td>
-      <td>Reference design selected for comparison.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>1</b></td>
-      <td align="center">Ease of use</td>
-      <td align="center">Datum</td>
-      <td>Reference design selected for comparison.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>1</b></td>
-      <td align="center">Portability</td>
-      <td align="center">Datum</td>
-      <td>Reference design selected for comparison.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>1</b></td>
-      <td align="center">Standard components</td>
-      <td align="center">Datum</td>
-      <td>Reference design selected for comparison.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>1</b></td>
-      <td align="center">Cost</td>
-      <td align="center">Datum</td>
-      <td>Reference design selected for comparison.</td>
-    </tr>
+---
 
-    <!-- Design 2 -->
-    <tr>
-      <td align="center"><b>2</b></td>
-      <td align="center">Safety</td>
-      <td align="center">0</td>
-      <td>Similar safety level because both use controlled motor-driven mechanisms.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>2</b></td>
-      <td align="center">Ease of use</td>
-      <td align="center">-</td>
-      <td>Stepper motor positioning requires more precise control and calibration.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>2</b></td>
-      <td align="center">Portability</td>
-      <td align="center">0</td>
-      <td>Both designs can be made reasonably compact.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>2</b></td>
-      <td align="center">Standard components</td>
-      <td align="center">0</td>
-      <td>Uses commonly available stepper, driver and controller components.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>2</b></td>
-      <td align="center">Cost</td>
-      <td align="center">0</td>
-      <td>Component cost is comparable for a student prototype.</td>
-    </tr>
+### Task 3: Justification for the scores given
 
-    <!-- Design 3 -->
-    <tr>
-      <td align="center"><b>3</b></td>
-      <td align="center">Safety</td>
-      <td align="center">0</td>
-      <td>Controlled motor movement provides a similar basic safety level.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>3</b></td>
-      <td align="center">Ease of use</td>
-      <td align="center">+</td>
-      <td>OLED/TFT provides a clear electronic display and simple user interaction.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>3</b></td>
-      <td align="center">Portability</td>
-      <td align="center">-</td>
-      <td>Aluminium housing and external power supply increase size and weight.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>3</b></td>
-      <td align="center">Standard components</td>
-      <td align="center">-</td>
-      <td>The complete system requires a different component set and more integration.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>3</b></td>
-      <td align="center">Cost</td>
-      <td align="center">-</td>
-      <td>CNC machining and display hardware increase the overall cost.</td>
-    </tr>
-
-    <!-- Design 4 -->
-    <tr>
-      <td align="center"><b>4</b></td>
-      <td align="center">Safety</td>
-      <td align="center">-</td>
-      <td>Solenoid actuation produces faster mechanical movement and needs additional protection.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>4</b></td>
-      <td align="center">Ease of use</td>
-      <td align="center">-</td>
-      <td>7-segment display provides less flexible information than the selected mechanism.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>4</b></td>
-      <td align="center">Portability</td>
-      <td align="center">0</td>
-      <td>The enclosed design can remain reasonably compact.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>4</b></td>
-      <td align="center">Standard components</td>
-      <td align="center">-</td>
-      <td>Multiple actuators and switching circuits increase system complexity.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>4</b></td>
-      <td align="center">Cost</td>
-      <td align="center">0</td>
-      <td>Component cost is reasonably comparable to the reference design.</td>
-    </tr>
-  </tbody>
-</table>
-
-</div>
+| Design No. | Objective | Score Allocated | Justification for the Score |
+| :---: | :--- | :---: | :--- |
+| **1** | Safety | Datum | Reference design selected for comparison. |
+| **1** | Ease of use | Datum | Reference design selected for comparison. |
+| **1** | Portability | Datum | Reference design selected for comparison. |
+| **1** | Standard components | Datum | Reference design selected for comparison. |
+| **1** | Cost | Datum | Reference design selected for comparison. |
+| **2** | Safety | 0 | Similar safety level because both use controlled motor-driven mechanisms. |
+| **2** | Ease of use | - | Stepper motor positioning requires more precise control and calibration. |
+| **2** | Portability | 0 | Both designs can be made reasonably compact. |
+| **2** | Standard components | 0 | Uses commonly available stepper, driver and controller components. |
+| **2** | Cost | 0 | Component cost is comparable for a student prototype. |
+| **3** | Safety | 0 | Controlled motor movement provides a similar basic safety level. |
+| **3** | Ease of use | + | OLED/TFT provides a clear electronic display and simple user interaction. |
+| **3** | Portability | - | Aluminium housing and external power supply increase size and weight. |
+| **3** | Standard components | - | The complete system requires a different component set and more integration. |
+| **3** | Cost | - | CNC machining and display hardware increase the overall cost. |
+| **4** | Safety | - | Solenoid actuation produces faster mechanical movement and needs additional protection. |
+| **4** | Ease of use | - | 7-segment display provides less flexible information than the selected mechanism. |
+| **4** | Portability | 0 | The enclosed design can remain reasonably compact. |
+| **4** | Standard components | - | Multiple actuators and switching circuits increase system complexity. |
+| **4** | Cost | 0 | Component cost is reasonably comparable to the reference design. |
