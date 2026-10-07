@@ -25,7 +25,8 @@
       <td align="right">₹1,050</td>
     </tr>
     <tr>
-      <td><b>DC Geared Motor + Timing Pulley & Belt</b></td>
+      <td><b>DC Geared Motor + pulley/gears
+<img width="1536" height="1024" alt="i" src="https://github.com/user-attachments/assets/31d6b800-31ae-452a-b842-c3056d2b1ea9" /></b></td>
       <td>Rotational actuator driving the card drums via timing belt</td>
       <td align="center">1</td>
       <td align="right">₹300</td>
