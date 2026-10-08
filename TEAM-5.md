@@ -13,3 +13,5 @@ This master index directory contains the foundational engineering design documen
 [ED-3 Worksheet: Pugh Decision Matrix and Scoring Justification](ED-3-Worksheet)
 
 [ED-4 Worksheet: Function Clustering and Subsystem Interactions](ED-4-Worksheet)
+ 
+[BOM: Bill Of Materials](BOM)
