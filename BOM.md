@@ -9,4 +9,5 @@
 | **6** | Real-Time Clock | Electronics team member | DS3231 RTC module | Battery-backed real-time clock, if required | 1 | Off-the-shelf component |
 | **7** | Display Mechanism | Mechanical team member | Flip cards and drum assembly | Three sections for Day, Month and Year | 3 sets | 3D printing, cutting and assembly |
 | **8** | Frame and Bezel | Mechanical team member | 3D-printing filament, such as PLA | Custom frame and front bezel | 1 set | CAD modelling and 3D printing |
-| **9** | Gears |
+| **9** | 10 Teeth Gear | Mechanical Team Member | 3D-printed OR Metal | placed between the motor shaft and 40 teeth gear | 3 | 3D-printed |
+| **10** | 40 Teeth Gear | Mechanical Team Member | 3D-printed OR Metal | placed between 10 teeth gear and the card shaft | 3 | 3D-printed |
