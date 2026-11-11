@@ -16,4 +16,4 @@ This master index directory contains the foundational engineering design documen
  
 [BOM: Bill Of Materials](BOM)
 
-[[FLOWCHART|FLOWCHART & Circuit Diagram]]
+[FLOWCHART](FLOWCHART)
