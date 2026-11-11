@@ -21,3 +21,5 @@ This master index directory contains the foundational engineering design documen
 [[Circuit Diagram|Circuit Diagram]]
 
 [[list of components|list of components]]
+
+[[Dimension Of The Model|Dimension Of The Model|]]
