@@ -18,4 +18,4 @@ This master index directory contains the foundational engineering design documen
 
 [FLOWCHART](FLOWCHART)
  
-[Circuit Diagram](Circuit Diagram)
+[CIRCUIT DIAGRAM](CIRCUIT DIAGRAM)
