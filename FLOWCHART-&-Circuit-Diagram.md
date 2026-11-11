@@ -25,6 +25,4 @@ flowchart TD
 
     Update --> Stay([Stay on Current Date<br>Ready for Next Input])
     Stay --> UserInput
-# Perpetual Calendar - Circuit Diagram
-<img width="1536" height="1024" alt="circuit diagram" src="https://github.com/user-attachments/assets/c4ca881c-df29-4bca-9f14-5d3895543722" />
 
