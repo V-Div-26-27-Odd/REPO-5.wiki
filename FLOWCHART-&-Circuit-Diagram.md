@@ -25,9 +25,6 @@ flowchart TD
 
     Update --> Stay([Stay on Current Date<br>Ready for Next Input])
     Stay --> UserInput
-# Perpetual Calendar - Circuit Diagram
-
-```mermaid
 flowchart LR
     subgraph PowerSystem["🔋 Power Supply System"]
         Batt["7.4V Li-ion Battery Pack"] -->|7.4V +| Switch["Power Switch"]
@@ -51,7 +48,6 @@ flowchart LR
         L298N_2 --> M3["Motor 3\n(Bucket / Output / Year)"]
     end
 
-    %% Shared Grounding Connections
     Batt -.-|Common GND| Reg
     Reg -.-|Common GND| ESP32
     ESP32 -.-|Common GND| L298N_1
