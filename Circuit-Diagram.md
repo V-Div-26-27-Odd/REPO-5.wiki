@@ -1,6 +1,5 @@
 
-<img width="1536" height="1024" alt="circuit diagram" src="https://github.com/user-attachments/assets/c895b54f-92b3-48a4-b790-2765be80080c" />
-# Perpetual Calendar - Circuit Diagram
+
 
 ```mermaid
 flowchart LR
