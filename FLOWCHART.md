@@ -11,13 +11,13 @@ flowchart TD
     UserInput --> MotorYear[Run Year Motor<br>1 Year]
 
     MotorDate --> DrumDate[Rotate Date Drum<br>by 1 Position]
-    DrumDate --> StopDate[Stop Motor at<br>Stopper]
+    DrumDate --> StopDate[Stop card at<br>Stopper]
 
     MotorMonth --> DrumMonth[Rotate Month Drum<br>by 1 Position]
-    DrumMonth --> StopMonth[Stop Motor at<br>Stopper]
+    DrumMonth --> StopMonth[Stop card at<br>Stopper]
 
     MotorYear --> DrumYear[Rotate Year Drum<br>by 1 Position]
-    DrumYear --> StopYear[Stop Motor at<br>Stopper]
+    DrumYear --> StopYear[Stop card at<br>Stopper]
 
     StopDate --> Update[/Update Display<br>New Date, Month, Year/]
     StopMonth --> Update
