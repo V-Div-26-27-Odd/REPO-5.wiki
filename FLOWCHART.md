@@ -23,6 +23,6 @@ flowchart TD
     StopMonth --> Update
     StopYear --> Update
 
-    Update --> Stay([Stay on Current Date<br>Ready for Next Input])
+    Update --> Stay([Stay on Current Date<br>Ready for Next Input Given By The RTC Module])
     Stay --> UserInput
 
